@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+.env
+
+# Models (trained weights)
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Training outputs
+models/_training_output/
+runs/
+logs/
+
+
+# VS Code
+.vscode/
+
+# Cache
+.cache/
+
+archive/
